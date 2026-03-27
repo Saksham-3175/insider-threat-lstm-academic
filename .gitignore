@@ -1,0 +1,9 @@
+data/
+outputs/*.npy
+outputs/*.pt
+*.pyc
+__pycache__/
+.venv/
+mlruns/
+*.egg-info
+.ipynb_checkpoints/
