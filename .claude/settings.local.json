@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/CODE/insider-threat-lstm/$HOME/data/**)",
+      "Bash(ls \"E:/CODE/insider-threat-lstm/outputs/\"*.npy)",
+      "Bash(python -c \":*)",
+      "Bash(jupyter nbconvert:*)",
+      "Bash(pip list:*)",
+      "Bash(ZMQ_TRANSPORT=tcp jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=600 --output training_pipeline.ipynb training_pipeline.ipynb)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(pandoc \"C:/Users/Saksham Shukla/Downloads/insider_threat_report.docx\" -o /tmp/report.md)",
+      "Read(//tmp/**)",
+      "Bash(SCRIPTS=\"C:/Users/Saksham Shukla/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/8d3d0d49-a82e-4f65-aaf4-56d49f516cd2/405fdf68-38b9-4f3d-bc3a-66c04c06aad5/skills/docx/scripts\")",
+      "Bash(cygpath -w /tmp/report_unpacked/word/document.xml)",
+      "Bash(pandoc \"C:/Users/Saksham Shukla/Downloads/insider_threat_report_with_code.docx\" -o /tmp/report_verify.md)"
+    ]
+  }
+}
